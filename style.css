@@ -1,5 +1,5 @@
 body {
-  background-color: #f4f6f9;
+  background-color: #f0f0f0;
 }
 
 h1, h2 {
@@ -12,5 +12,5 @@ h1, h2 {
 }
 
 input[readonly] {
-  background-color: #e9ecef;
+  background-color: white;
 }
