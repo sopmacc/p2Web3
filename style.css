@@ -1,0 +1,16 @@
+body {
+  background-color: #f4f6f9;
+}
+
+h1, h2 {
+  color: #1f3b63;
+}
+
+.table thead {
+  background-color: #1f3b63;
+  color: #fff;
+}
+
+input[readonly] {
+  background-color: #e9ecef;
+}
